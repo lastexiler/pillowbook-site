@@ -1,7 +1,7 @@
 # PillowBook Privacy Policy
 
 Effective date: September 13, 2026  
-Last updated: October 23, 2026  
+Last updated: December 2, 2026  
 Version: 1.1
 
 This Privacy Policy applies to the iOS application PillowBook (the “App”) and the public support pages directly associated with the App.
@@ -37,9 +37,9 @@ The App may process and store the following information locally to provide featu
 
 Content hashes are used only to detect duplicate imports and to repair damaged books, and the device identifier is used only to distinguish this device’s statistics records. Neither is used to identify you, and neither is sent to the Developer by the App.
 
-### 2.2 Images you select from Photos
+### 2.2 Images and videos you select from Photos
 
-If you use the iOS photo picker to choose a reading background, a custom cover, or an image for a note, the App receives only the image you expressly select; it does not request access to browse your entire photo library or request camera access. A resized, cropped, and processed copy remains locally until you replace or delete that image, delete the related book, or delete the App.
+If you use the iOS photo picker to choose a reading background, a custom cover, an image for a note, or a theme background for the Me page (a photo, a video, or a Live Photo), the App receives only the item you expressly select; it does not request access to browse your entire photo library or request camera access. For an image, a resized, cropped, and processed copy remains locally; for a video or a Live Photo, only a short, compressed, and cropped clip is kept, and the original video is not stored. These copies remain until you replace or delete them, delete the related book, or delete the App.
 
 ### 2.3 Speech and on-device intelligence
 
