@@ -38,6 +38,7 @@ Coming soon
 - Fixed links in EPUBs that point to a chapter's start, a contents page or a heading being taken for notes and opening a note card.
 - Fixed a book's box also framing the text in between when several files are joined into one chapter.
 - Fixed the reading position moving back a chapter after Redetect Chapters and then switching back to the previous way of splitting.
+- Fixed narration continuing after the book had closed when you tapped the Today’s Reading widget while the Listen screen was open.
 
 ## 1.2
 
