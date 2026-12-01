@@ -2,11 +2,11 @@
 
 The sample book PillowBook uses to check its EPUB typesetting, free to download.
 
-> [Download “枕书 · 样式测试” (PillowBook Style Test)](../assets/testbook/PillowBook-StyleTest.epub) — EPUB, about 700 KB, 24 November 2026 edition
+> [Download “枕书 · 样式测试” (PillowBook Style Test)](../assets/testbook/PillowBook-StyleTest.epub) — EPUB, about 780 KB, 1 December 2026 edition
 
 ## What it is
 
-- A reflowable EPUB 3 with ten chapters and more than 120 short sections. Each section shows one common way EPUBs are styled: full-page backgrounds, bleeds, boxes, pictures, text styles, CSS selectors, floats, negative margins and more.
+- A reflowable EPUB 3 with twelve chapters and more than 160 short sections. Each section shows one common way EPUBs are styled: full-page backgrounds, bleeds, boxes, pictures, text styles, CSS selectors, floats, negative margins, tables, left and right placement and more.
 - Every section starts with the sample, then says what the styling is meant to do, how far PillowBook gets with it today, and the CSS it uses.
 - The mark after each heading, 【已实现】【部分实现】【未实现】【backlog】, is PillowBook’s support for that styling: done, partly done, not done, and set aside for now.
 - The notes on PillowBook’s support follow the latest version in development, so a few of them only apply from the next release.
