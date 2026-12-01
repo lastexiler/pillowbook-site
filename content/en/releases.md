@@ -29,6 +29,7 @@ Coming soon
 
 - **Page Turning Rebuilt from the Ground Up**: The way pages turn has been rewritten. The wait between your tap and the page starting to move is about a third of what it was, most noticeably on older iPhones, and turning many pages in a row no longer stutters. Reading also uses less memory, so long sessions stay steady. Your reading progress is saved automatically, as before.
 - **Smoother Auto Page Turn in Scroll**: With Auto Page Turn on in Scroll, the page now moves forward continuously instead of in small jumps.
+- **Faster Switching in Very Long Chapters, with Progress**: In a book whose chapter is very long (a txt with no chapter breaks, say), switching between Horizontal and Vertical or to the Night theme now takes about half as long. While you wait, the text you were reading stays on screen under a "Laying out…" progress indicator — in Scroll it is no longer a blank page.
 - **Boxed Content Spaced as in the Book**: Boxes with a background or a border in EPUBs no longer get extra space where the book asked for none — a title bar inside a frame now sits flush against it, and boxes placed one after another stay together.
 - **Contents Follow the Book's Own Levels**: An EPUB's Contents are indented the way the book's own table of contents is, and group titles that can't be tapped in the original are kept as groups. Afterwords and closing notes that used to sit under the last volume in some books are back at the top level. Books already imported update when you open them.
 - **Chapters Start Where They Should**: A banner or picture placed just before a chapter's start in an EPUB now belongs to that chapter, instead of trailing the previous chapter on a page of its own.
@@ -42,6 +43,7 @@ Coming soon
 - Fixed a book's box also framing the text in between when several files are joined into one chapter.
 - Fixed the reading position moving back a chapter after Redetect Chapters and then switching back to the previous way of splitting.
 - Fixed narration continuing after the book had closed when you tapped the Today’s Reading widget while the Listen screen was open.
+- Fixed the reading position creeping backwards after switching between Horizontal and Vertical several times in Scroll.
 
 ## 1.2
 
