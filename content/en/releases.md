@@ -12,6 +12,7 @@ Coming soon
 - **A 3D book under Recently Read**: At the top of Library, the book you read last is now a 3D book wearing its own cover, as thick as the book is long — in Paperback, Vintage or Hardcover.
 - **Folding Contents**: In long books with volumes, scroll Contents fast and the volumes collapse to one line each; rest on a volume and it opens, so any volume is a few flicks away.
 - **Page Turning, Rebuilt and Faster**: Page turning has been rebuilt from the ground up — the page moves the moment you tap, and you can now set how fast it turns.
+- **Tables in Finely Typeset EPUBs**: Tables are now laid out the way the book has them — cells side by side, with their backgrounds, borders and merged cells — so ranking lists, profile cards and other layouts built with tables come out right.
 
 ### New
 
