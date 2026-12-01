@@ -24,6 +24,7 @@ Coming soon
 - **Text Wrap and Overlaps as in the Book**: Where an EPUB floats a picture, a block of text or a drop cap to one side, what follows now wraps around it. Chapter titles pulled up over a header picture or a badge, pictures aligned left or right, and columns given part of the width are laid out as the book wrote them.
 - **Turn Speed**: Page Turning under Layout has a new Turn Speed slider. Set how fast the Page Turn and Page Curl animations run: faster to the left, slower to the right.
 - **Show System Status Bar**: Reading Habits in Reading Settings has a new Show System Status Bar switch. Turn it off and the system's clock, signal and battery no longer show while you read, so they stop covering a frontispiece or chapter picture that runs to the top of the screen; on iPad, the page also takes the strip the bar used. It is on by default.
+- **Full-Page Art: Crop to Fill or Blur Edges**: Reading Settings has a new Pictures group. For an illustration that takes a whole page of an EPUB (a frontispiece, say), you can choose how it is shown when you read page by page: Crop to Fill covers the page with the picture and cuts off what does not fit; Blur Edges shows the whole picture and fills the room beside it with a blurred copy. Crop to Fill is the default: on iPad and iPhone Duo these pictures used to be shown whole with blurred edges, and now they fill the page. To see the whole picture, long-press the page.
 
 ### Improvements
 
