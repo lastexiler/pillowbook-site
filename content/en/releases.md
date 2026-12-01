@@ -13,6 +13,7 @@ Coming soon
 - **Folding Contents**: In long books with volumes, scroll Contents fast and the volumes collapse to one line each; rest on a volume and it opens, so any volume is a few flicks away.
 - **Page Turning, Rebuilt and Faster**: Page turning has been rebuilt from the ground up — the page moves the moment you tap, and you can now set how fast it turns.
 - **Finely Typeset EPUBs: Tables and Text Wrap**: Tables are laid out the way the book has them — cells side by side, with their backgrounds, borders and merged cells. Text now wraps around floated pictures and drop caps, and chapter titles set over a header picture and pictures placed to one side follow the book too.
+- **Your Own Theme Background**: The background of Me can now be your own photo, video or Live Photo; videos and Live Photos play in a loop.
 
 ### New
 
@@ -25,7 +26,7 @@ Coming soon
 - **Turn Speed**: Page Turning under Layout has a new Turn Speed slider. Set how fast the Page Turn and Page Curl animations run: faster to the left, slower to the right.
 - **Show System Status Bar**: Reading Habits in Reading Settings has a new Show System Status Bar switch. Turn it off and the system's clock, signal and battery no longer show while you read, so they stop covering a frontispiece or chapter picture that runs to the top of the screen; on iPad, the page also takes the strip the bar used. It is on by default.
 - **Full-Page Art: Crop to Fill or Blur Edges**: Reading Settings has a new Pictures group. For an illustration that takes a whole page of an EPUB (a frontispiece, say), you can choose how it is shown when you read page by page: Crop to Fill covers the page with the picture and cuts off what does not fit; Blur Edges shows the whole picture and fills the room beside it with a blurred copy. Crop to Fill is the default: on iPad and iPhone Duo these pictures used to be shown whole with blurred edges, and now they fill the page. To see the whole picture, long-press the page.
-- **Your Own Photo or Video as the Theme Background**: The last tile under Theme on Me is now yours — pick a photo, a video or a Live Photo from your library and it becomes the background of Me, alongside Reef and Aurora; videos and Live Photos play in a loop. There is one slot: to change it, tap the button at the tile's top-right corner and pick again. Only about the first 8 seconds of a video are used; a video over 150 MB or shorter than 1.5 seconds is not taken, and the background stays as it was.
+- **Your Own Photo or Video as the Theme Background**: The last tile under Theme on Me is now yours — pick a photo, a video or a Live Photo from your library and it becomes the background of Me, alongside Reef and Aurora; videos and Live Photos play in a loop. A few limits: there is one slot, and picking again replaces what was there; photos and videos are cropped to a tall picture; only about the first 8 seconds of a video are used, without sound; a video over 150 MB or shorter than 1.5 seconds can't be used; when a Live Photo's motion is shorter than 1.5 seconds, only its still is used. If a file can't be used there is no message, and the background stays as it was. The original video is not stored in PillowBook; only a short compressed clip is kept.
 
 ### Improvements
 
