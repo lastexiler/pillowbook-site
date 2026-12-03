@@ -2,7 +2,7 @@
 
 The sample book PillowBook uses to check its EPUB typesetting, free to download.
 
-> [Download “枕书 · 样式测试” (PillowBook Style Test)](../assets/testbook/PillowBook-StyleTest.epub) — EPUB, about 810 KB, 3 December 2026 edition
+> [Download “枕书 · 样式测试” (PillowBook Style Test)](../assets/testbook/PillowBook-StyleTest.epub) — EPUB, about 820 KB, 3 December 2026 edition
 
 ## What it is
 

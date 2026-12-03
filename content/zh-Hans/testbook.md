@@ -2,7 +2,7 @@
 
 枕书用来检验 EPUB 排版的测试用样书，可以免费下载。
 
-> [下载「枕书 · 样式测试」](../assets/testbook/PillowBook-StyleTest.epub)（EPUB，约 810 KB，2026-12-03 版）
+> [下载「枕书 · 样式测试」](../assets/testbook/PillowBook-StyleTest.epub)（EPUB，约 820 KB，2026-12-03 版）
 
 ## 这是什么
 

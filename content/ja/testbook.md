@@ -2,7 +2,7 @@
 
 「まくらと本」が EPUB の組版を確認するために使っているテスト用サンプルブックです。無料でダウンロードできます。
 
-> [「枕书 · 样式测试」（スタイルテスト）をダウンロード](../assets/testbook/PillowBook-StyleTest.epub)（EPUB、約 810 KB、2026 年 12 月 3 日版）
+> [「枕书 · 样式测试」（スタイルテスト）をダウンロード](../assets/testbook/PillowBook-StyleTest.epub)（EPUB、約 820 KB、2026 年 12 月 3 日版）
 
 ## どんな本か
 
