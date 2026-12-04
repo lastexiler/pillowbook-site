@@ -48,6 +48,7 @@ Coming soon
 - Fixed the reading position moving back a chapter after Redetect Chapters and then switching back to the previous way of splitting.
 - Fixed narration continuing after the book had closed when you tapped the Today’s Reading widget while the Listen screen was open.
 - Fixed the reading position creeping backwards after switching between Horizontal and Vertical several times in Scroll.
+- Fixed the library and the reading page shifting down while Screen Recording was on, with iPhone Duo's inner display held sideways.
 
 ## 1.2
 
