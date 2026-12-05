@@ -50,6 +50,8 @@ Coming soon
 - Fixed narration continuing after the book had closed when you tapped the Today’s Reading widget while the Listen screen was open.
 - Fixed the reading position creeping backwards after switching between Horizontal and Vertical several times in Scroll.
 - Fixed the library and the reading page shifting down while Screen Recording was on, with iPhone Duo's inner display held sideways.
+- Fixed the reading position moving backwards when you closed a book and opened it again in Scroll.
+- Fixed a tap on the status bar at the top of the screen scrolling the book all the way back to its beginning in Scroll, with progress dropping to 0%.
 
 ## 1.2
 
