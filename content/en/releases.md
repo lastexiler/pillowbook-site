@@ -9,6 +9,7 @@ Coming soon
 **Good news**: The free library now holds 15 books, up from 5 | It takes effect as soon as you update to 1.3; there is nothing you need to do. {.notice}
 ### Highlights {.highlights}
 
+- **Reading Journal**: The lines you underlined, the notes you wrote, the bookmarks you left and the days you read, gathered into a journal you can leaf through — with an index and pages for every year, every month and every book; three styles, and the cover, paper, bookmark and handwriting can all be changed.
 - **A 3D book under Recently Read**: At the top of Library, the book you read last is now a 3D book wearing its own cover, as thick as the book is long — in Paperback, Vintage or Hardcover.
 - **Folding Contents**: In long books with volumes, scroll Contents fast and the volumes collapse to one line each; rest on a volume and it opens, so any volume is a few flicks away.
 - **Page Turning, Rebuilt and Faster**: Page turning has been rebuilt from the ground up — the page moves the moment you tap, and you can now set how fast it turns.
@@ -17,6 +18,13 @@ Coming soon
 
 ### New
 
+- **Reading Journal**: PillowBook gathers what your reading leaves behind — the lines you underline, the notes you write, the bookmarks you leave, how long you read each day and how far you got — into a journal you turn page by page. After the cover page comes an index; then a summary and a book list for each year, and a calendar and the books you read for each month; and finally every book: first a page of records (when you started, how many days and how long you read, how far you got), then your notes on it. On iPhone you see one page at a time; on iPad and on iPhone Duo's inner display, two pages side by side. The journal is only for looking through — there is nothing to organise: everything in it comes from what you did while reading, and the more you read, the thicker it gets.
+- **Three ways into the journal**: the brass clip beside the Library title; the third card under Recently Read; or touch and hold a book in Library and choose Journal to open straight at that book's page. The brass clip comes as Cat, Lettering or Bulldog Clip — choose one under Journal Entrance in Library in Settings.
+- **Three journal styles**: Dossier, Handmade and Minimal, with Dossier as the default. Tap the brass clip at the top right of the page to open Journal Style. You can switch the whole set, or change things one at a time: the cover (Chestnut Leather, Brown Leather, Black Leather) and the paper; the brass clip, the bookmark tucked into the notebook (Classic Bookmark, Edge to Edge, Exhibition Ticket, Letterpress Ticket, Library Card, Film Strip) and the year and month tabs; the layout of the note pages, how underlines and notes look, how photos are stuck in; and which handwriting is used and in what colour. Every option has a small preview, and your choice takes effect at once.
+- **Rate a book and give it genres**: In the Dossier and Handmade styles, each book's page lets you give it one to five stars — tap, or hold the stars and slide; slide past the left of the first star to go back to no rating — and add up to three genres from a list of 15.
+- **From the journal back to the book**: Touch and hold a note to close the journal and open the book at that note; touch and hold a book's cover to open the book; on the index, the yearly book list and the month pages, touch and hold a book to turn to its page in the journal. A single tap first shows, at the bottom of the screen, where touch and hold will take you. Touch and hold a photo in your notes to see it full size.
+- **Deleted books keep their notes**: When you delete a book that has underlines, notes or bookmarks, its records and notes stay in the journal.
+- **Two handwriting fonts**: For books in Simplified or Traditional Chinese, Font in Layout now offers two handwriting faces, 悠哉 (Yozai) and 小赖 (Xiaolai).
 - **Folding Contents**: In books with volumes, Contents folds as you scroll — scroll fast and the volumes collapse to one line each, so any volume is a few flicks away; slow down and rest on a volume, and it opens. When you open Contents, the volume you're reading is open.
 - **A 3D book under Recently Read**: Recently Read at the top of Library is now a set of cards you swipe left and right. The first card is the book you read last, shown as a 3D book wearing its own cover and as thick as the book is long; swipe once more for the other books you are reading.
 - **Book Style**: Library in Settings has a new Book Style option: the 3D book comes as Paperback, Vintage or Hardcover.
@@ -32,6 +40,7 @@ Coming soon
 
 ### Improvements
 
+- **Page Curl is now the default**: On a new install, or if you have never changed anything in Layout, pages now turn with Page Curl; if you have, your page turning stays as it was. You can switch under Page Turning in Layout.
 - **Page Turning Rebuilt from the Ground Up**: The way pages turn has been rewritten. The wait between your tap and the page starting to move is about a third of what it was, most noticeably on older iPhones, and turning many pages in a row no longer stutters. Reading also uses less memory, so long sessions stay steady. Your reading progress is saved automatically, as before.
 - **Smoother Auto Page Turn in Scroll**: With Auto Page Turn on in Scroll, the page now moves forward continuously instead of in small jumps.
 - **Faster Switching in Very Long Chapters, with Progress**: In a book whose chapter is very long (a txt with no chapter breaks, say), switching between Horizontal and Vertical or to the Night theme now takes about half as long. While you wait, the text you were reading stays on screen under a "Laying out…" progress indicator — in Scroll it is no longer a blank page.
@@ -52,6 +61,7 @@ Coming soon
 - Fixed the library and the reading page shifting down while Screen Recording was on, with iPhone Duo's inner display held sideways.
 - Fixed the reading position moving backwards when you closed a book and opened it again in Scroll.
 - Fixed a tap on the status bar at the top of the screen scrolling the book all the way back to its beginning in Scroll, with progress dropping to 0%.
+- Fixed PillowBook freezing when iPhone Duo's inner display was turned from sideways to upright.
 
 ## 1.2
 
