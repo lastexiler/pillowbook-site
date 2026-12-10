@@ -4,7 +4,7 @@ New features and fixes in each version of PillowBook.
 
 ## 1.3
 
-Coming soon
+December 10, 2026
 
 **Good news**: The free library now holds 15 books, up from 5 | It takes effect as soon as you update to 1.3; there is nothing you need to do. {.notice}
 ### Highlights {.highlights}
